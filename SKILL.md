@@ -20,6 +20,8 @@ Higgsfield's `/short-drama` workflow does the actual making, one episode per run
 
 - **Read first:** the series skill, its `series-arc.md`, and the previous `episode-N.md`.
 - **Open exactly where the last episode ended.** Before writing, look at the last 20 s of the previous final film: where everyone stands, what they hold, who is sitting, the light. Write the opening to match. A restart at a different spot (for example back at the gate) was rejected as "drifted".
+- **Check props and states at the end of the last episode.** Anything dropped, broken or put down there is still that way when the next episode opens. If the new script needs it back in someone's hand, write the pick-up into the script; for example, a walking stick that fell in one episode is picked up from the ground in the next.
+- **If the plan check says the previous episode's lines were never filmed** (this happens when episodes open with the same scene heading), record a `skip` over the previous episode's lines. Give the true reason (that episode is already finished in its own run) and the user's own words for starting this episode. Never re-film a finished episode to satisfy the check.
 - **Reuse every picture:** returning people, places, props and the crowd picture. Make new pictures only for new people, places or props.
 - **Keep the look, quality, format and edit kinds** of the series (a new look is a new series).
 - **Everyone in the script is on screen.** Plant late-revealed people early (for example in the last row).
