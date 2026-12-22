@@ -25,6 +25,12 @@ Higgsfield's `/short-drama` workflow does the actual making, one episode per run
 - **Reuse every picture:** returning people, places, props and the crowd picture. Make new pictures only for new people, places or props.
 - **Keep the look, quality, format and edit kinds** of the series (a new look is a new series).
 - **Everyone in the script is on screen.** Plant late-revealed people early (for example in the last row).
+- **No generic dialogue.** Viewers notice flat lines. Before showing a script, test every line:
+  - Cover the name: could anyone else in the cast say it? If so, rewrite it. Keep a short "how each one talks" list in the series bible.
+  - Does it only pass on or ask for information ("What does that mean?")? Cut it, or let the person answer sideways with a fact, a memory or a joke.
+  - Does it use a real thing from that person's life (food, work, money, a debt) instead of an idea?
+  - Bring back something from an earlier episode at least twice, and give each scene one line worth quoting.
+  - Rewrite lines before the clips are made: it is free then. Match the old word count so the clip lengths and price hold.
 - **Write a script that fills the target length** without padding: deepen the turns, plant seeds for later episodes, and end right after the change lands.
 
 ## Length
@@ -43,6 +49,7 @@ Anyone without a stated age, who isn't presented as an adult (a priest, lawyer, 
 - Give a figure of authority a presented-adult role word in the script ("FATHER MENSAH, the priest"), so they count as an adult.
 - Keep the opening wide shot of every clip clean: that is where the losses happened.
 - No ages in scripts unless the user gives them.
+- Hold every shot of a protected person for at least 1.5 seconds. The safety look samples one frame a second and needs to see each protected person once per planned shot; a shorter shot can fall between those frames, and then the clip can never pass. A one-word reaction ("Mama!") lost a whole clip this way.
 
 ## House style for the finished episode
 
@@ -63,13 +70,25 @@ Anyone without a stated age, who isn't presented as an adult (a priest, lawyer, 
 - **Cars and entrances:** the right driver; doors hinged and opening the right way; people come in through open gates, never through fences.
 - **Lines:** spoken exactly as written.
 - **Sound:** no long silent holds, and even loudness across joins. Put music under the tension.
+- **Stray voices:** read the words of every clip, not only the written lines. A crowd scene can carry a voice saying made-up words.
+- **Lettering on props:** check that a logo or sign reads upright. A hand-held close-up can turn it sideways, and the viewer reads the letters as stacked.
 
 ## Cheap fixes (try these before any remake)
 
 - **Someone faces the wrong way:** mirror the shot (crop in first if readable text is in frame). Check that knots, partings and other one-sided details still match the next shot.
 - **One bad shot inside a take:** splice in the same shot from another take, frame for frame, so the sound stays in sync. Keep backups.
 - **Only a new shot can fix it:** make a short 5 s replacement, using a frame of the preferred take as reference, and keep only its clean frames.
+- **Follow-on clips can open on a repeat of the last frame** of the clip they continue (a stutter at the join). Measure the first frames against the parent's last frame and trim the repeats in the cut.
+- A prop with handwriting: the picture model invents a name ("Jane") when asked for a handwritten line, and prompts can't carry names. Ask for "a scribble of hurried pen strokes" instead, or blur the writing in the edit with a soft-edged mask (a plain box shows as a pale patch). In clip lines, never describe the writing as readable.
+- **A name said with "sh" instead of "s"** (for example "Oshu" for "Owusu"): measure the hiss inside the word rather than trusting a transcript. An "s" centres around 6,400–9,700 Hz and an "sh" around 4,000 Hz. Shift only that hiss up about 2,600 Hz; it is free, sound-only, and the lips still match. Name spellings in the clip words ("oh-WOO-soo") help, but they don't guarantee it.
+- **Two voices sound alike:** measure each speaker's pitch first. If they sit close (for example 120 and 122 Hz), lower the older speaker's lines to about 100 Hz and add breath, on the separated voices, with the timing unchanged.
+- **Check a face against the previous episode, not only its picture.** If every clip and the last episode agree with each other, the episode is consistent even when the picture differs; fix only the shots that differ.
 - **After any change:** recheck, re-render, rebuild the cards, upload, show, and register the new film.
+- **A regular with no picture drifts.** When the check sets a character to words (a big cast and few lines), his face will not match earlier episodes. Fix his close-up with a face swap from his old face picture; for a shot under 4 seconds, loop it forward-back-forward to 4 seconds and keep only the original frames. Use the full swap when it also restores his hair; blend only the face when the swap changes the clothes.
+- **Download sound effects fresh for every video** (one download covers one track in one video); keep their ids in the edit folder.
+- **Give people room in the location picture itself.** If the place picture shows a tight space (for example "three metres of ground around the grave"), every clip crowds the actors against the casket, pit or table. Make the place picture wide, with open ground in front of the focal object, and write each position on that open ground ("at the back of the open ground, four big steps in front of the grave"), never relative to the object's edge. Props that get handed out go on a chair or table away from the casket.
+- **When a remake is asked for, keep the clip's approved length.** A new length is a new plan: the pay gate then needs the plan screen shown again and a fresh yes. Fit a longer shot by trimming a silent one in the same clip.
+- **A music track of the wrong length:** the music model can ignore the asked length and the timings written in its wording. Measure the tempo, the bars and the last chord, then cut a bed on bar lines with its last chord on the cut you want.
 - **Never propose a remake yourself.** A remake is made only when the user asks, with one money line afterwards.
 
 ## 1080p
